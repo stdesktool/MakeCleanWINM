@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+*.egg-info/
+*.egg
+
+# Distribution
+build/
+dist/
+*.spec
+
+# Runtime
+uploads/
+results/
+logs/
+*.log
+*.sqlite
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test files
+test_*
+*_test.csv
+*.csv
+!requirements.txt
+
+# Backup
+*.bak
+*.backup
